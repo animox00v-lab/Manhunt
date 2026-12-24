@@ -1,0 +1,6 @@
+{
+  "compilerOptions": { "target": "es2022", "module": "nodenext", "strict": true, "noEmit": true,
+    "allowImportingTsExtensions": true, "erasableSyntaxOnly": true, "skipLibCheck": true,
+    "lib": ["es2022", "dom", "dom.iterable"], "types": ["node"] },
+  "include": ["src", "test", "web"]
+}

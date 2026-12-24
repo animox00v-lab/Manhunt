@@ -1,0 +1,20 @@
+{
+  "name": "revierjagd",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test test/*.test.ts",
+    "check": "tsc -p .",
+    "build": "node web/build.mjs",
+    "e2e": "node web/build.mjs && node test/e2e.mjs"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.0",
+    "@types/node": "^22.0.0",
+    "esbuild": "^0.25.0"
+  },
+  "dependencies": {
+    "qrcode-generator": "^1.4.4",
+    "jsqr": "^1.4.0"
+  }
+}
